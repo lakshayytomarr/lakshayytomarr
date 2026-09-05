@@ -30,12 +30,7 @@ My approach: understand the internals, then build it — not just call an API an
 ### 💻 Tech Stack
 
 <p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40"/>
+<img src="https://skillicons.dev/icons?i=py,flask,sqlite,git,vscode,discord" />
 </p>
 
 ---
@@ -43,19 +38,3 @@ My approach: understand the internals, then build it — not just call an API an
 ### 📌 Pinned Project
 
 **[Recall](https://github.com/lakshayytomarr/recall)** — a private search engine over personal documents, combining custom keyword search with semantic search, built from scratch.
-
----
-
-### 📊 GitHub Stats
-
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=lakshayytomarr&show_icons=true&theme=dark&hide_border=true" width="48%">
-</p>
-
----
-
-### 📈 Activity Graph
-
-<p align="left">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshayytomarr&theme=react-dark&hide_border=true" width="100%">
-</p>
