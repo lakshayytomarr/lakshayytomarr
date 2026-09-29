@@ -15,7 +15,7 @@ My approach: understand the internals, then build it — not just call an API an
 🤝 Connect
 <p align="left"> <a href="https://github.com/lakshayytomarr" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a> <a href="https://linkedin.com/in/lakshayytomarr" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> </p>
 💻 Tech Stack
-<p align="left"> <img src="https://skillicons.dev/icons?i=py,flask,sqlite,git,vscode,discord" /> </p>
+<p align="left"> <img src="(https://skillicons.dev/icons?i=python,flask,sqlite,git,github,vscode,html,css,js,numpy,huggingface)" /> </p>
 
 
 
