@@ -15,10 +15,18 @@ My approach: understand the internals, then build it — not just call an API an
 🤝 Connect
 <p align="left"> <a href="https://github.com/lakshayytomarr" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a> <a href="https://linkedin.com/in/lakshayytomarr" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> </p>
 💻 Tech Stack
-<p align="left"> <img src="(https://skillicons.dev/icons?i=python,flask,sqlite,git,github,vscode,html,css,js,numpy,huggingface)" /> </p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,flask,sqlite,git,github,vscode,html" />
+</p>
+</p>
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+</p>
 
-
-
+![LeetCode Stats](https://leetcard.jacoblin.cool/lakshayytomarr?theme=dark&font=baloo2&ext=heatmap)
 
 📌 Pinned Project
 
