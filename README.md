@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Lakshay</h1> <h3 align="center">Building things at the intersection of data, search & systems</h3> <p align="center">Turning ideas into working software, one commit at a time.</p>
 🚀 About Me
 
-Lakshay, here — building software from first principles.
-
 I'm into data science, AI/ML, and information retrieval, and I enjoy building things end-to-end rather than stitching together existing tools.
 
 Currently working with Python, Flask, SQLite, and sentence-transformers, while sharpening my fundamentals through hands-on projects.
