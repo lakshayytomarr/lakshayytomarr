@@ -5,7 +5,6 @@ I'm into data science, AI/ML, and information retrieval, and I enjoy building th
 
 Currently working with Python, Flask, SQLite, and sentence-transformers, while sharpening my fundamentals through hands-on projects.
 
-My approach: understand the internals, then build it — not just call an API and call it done.
 
 
 
